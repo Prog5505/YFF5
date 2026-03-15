@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css"
+
+    <meta charset="UTF-8">
+    <title>Klikkespill</title>
+    <style>
+        body { font-family: Arial; text-align: center; margin-top: 50px; }
+        #game { margin: 20px; }
+        #highscoreList { margin-top: 30px; }
+    </style>
+</head>
+<body>
+
+    <h1><i class="fa-solid fa-gamepad"></i> Klikkespill</h1>
+
+   <p>Trykk på knappen for å få poeng! <i class="fa-solid fa-face-smile fa-beat"></i></p>
+
+<p id="score">Poeng: 0</p>
+
+<button id="clickBtn"><i class="fa-solid fa-hand-pointer"></i> Klikk meg!</button>
+<button id="endGameBtn"><i class="fa-solid fa-skull"></i> Game Over</button>
+
+<h2><i class="fa-solid fa-trophy"></i> Highscore (Top 10)</h2>
+<ul id="highscoreList"></ul>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
